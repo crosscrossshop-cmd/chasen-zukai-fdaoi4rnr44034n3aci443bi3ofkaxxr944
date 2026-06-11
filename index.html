@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>新しいお茶の道具（茶せん）を作る計画</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 和風カラーパレットと基本設定 */
+        :root {
+            --matcha: #4a5d23;
+            --matcha-light: #e8ede1;
+            --bamboo: #eaddcf;
+            --text-main: #333333;
+        }
+        body {
+            background-color: #f9f6f0;
+            color: var(--text-main);
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.6;
+        }
+        .text-matcha { color: var(--matcha); }
+        .bg-matcha { background-color: var(--matcha); }
+        .bg-matcha-light { background-color: var(--matcha-light); }
+        .bg-bamboo { background-color: var(--bamboo); }
+        .border-matcha { border-color: var(--matcha); }
+        
+        .card {
+            background-color: white;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            padding: 1.5rem;
+        }
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--matcha);
+            border-bottom: 2px solid var(--matcha);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            margin-top: 2.5rem;
+        }
+        .section-title::before {
+            content: '🍵';
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body class="pb-24">
+
+    <!-- ヘッダー・結論 -->
+    <header class="bg-matcha text-white py-8 px-4 md:px-8 shadow-md">
+        <div class="max-w-5xl mx-auto">
+            <h1 class="text-3xl md:text-4xl font-bold mb-6">新しいお茶の道具（茶せん）を作る計画</h1>
+            
+            <div class="bg-white text-gray-800 p-6 rounded-lg shadow-inner">
+                <h2 class="text-xl font-bold text-matcha mb-4 border-b-2 border-matcha inline-block pb-1">■ 目的（やりたいこと）と、相談したいこと</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <p class="font-bold mb-2">🎯 やりたいこと</p>
+                        <p class="bg-gray-100 p-3 rounded">自分たちの会社で<strong class="text-matcha text-lg">「先っぽが120本ある、プラスチックみたいにじょうぶな素材の『茶せん』」</strong>を新しく作って、インターネット（Amazon）で売ります。</p>
+                    </div>
+                    <div>
+                        <p class="font-bold mb-2">🗣️ プロの松岡さんに相談したいこと</p>
+                        <ul class="list-decimal pl-5 space-y-2 bg-gray-100 p-3 rounded">
+                            <li>私たちが考えた「こんな道具にしたい！」というアイディアで、本当に良いものが作れそうか？</li>
+                            <li>「誰でも簡単においしい抹茶が作れる！」ということを伝えるために、どんな写真や絵を用意したらいいか？</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 md:px-8">
+
+        <!-- 1. 基礎知識 -->
+        <section>
+            <h2 class="section-title">1. 茶道（さどう）のキホン</h2>
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <div class="card">
+                    <h3 class="font-bold text-lg mb-3 border-l-4 border-matcha pl-2">言葉の意味</h3>
+                    <ul class="space-y-3">
+                        <li><span class="font-bold bg-matcha-light px-2 py-1 rounded">茶道（さどう）</span><br>お茶をたてる（作る）ことや、飲むことを通して、心を落ち着けたり、日本の文化を楽しむこと。</li>
+                        <li><span class="font-bold bg-matcha-light px-2 py-1 rounded">茶事（ちゃじ）</span><br>お客さんを呼んで、きちんともてなす「お茶のパーティー」のこと。お茶をたてるのは、このパーティーの一部です。</li>
+                    </ul>
+                    <div class="mt-3 p-3 bg-gray-50 rounded text-sm">
+                        <p class="font-bold mb-1">参考：お茶のパーティーの流れ</p>
+                        <a href="https://jogaku.co.jp/sadou/chaji-schedule.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline break-all">https://jogaku.co.jp/sadou/chaji-schedule.html</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="font-bold text-lg mb-3 border-l-4 border-matcha pl-2">歴史の流れ</h3>
+                    <ul class="space-y-2 relative border-l-2 border-gray-300 ml-3 pl-4">
+                        <li class="relative">
+                            <span class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-matcha"></span>
+                            <strong class="text-matcha">ずーっと昔（1191年）</strong><br>栄西（えいさい）というお坊さんが中国からお茶の種を持ってきて、抹茶の飲み方を伝えました。最初はクスリや眠気ざましとして飲まれていました。
+                        </li>
+                        <li class="relative mt-4">
+                            <span class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-matcha"></span>
+                            <strong class="text-matcha">その後</strong><br>京都の宇治（うじ）という場所で、今の抹茶と同じ作り方ができました。
+                        </li>
+                        <li class="relative mt-4">
+                            <span class="absolute -left-6 top-1 w-3 h-3 rounded-full bg-matcha"></span>
+                            <strong class="text-matcha">戦国時代くらい</strong><br>千利休（せんのりきゅう）という人が、今のようなお茶の文化を完成させました。
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3 class="font-bold text-lg mb-3">お家で抹茶を作るのに必要なアイテム5つ</h3>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-center">
+                <div class="bg-bamboo p-4 rounded shadow-sm font-bold flex items-center justify-center">1. 抹茶の粉</div>
+                <div class="bg-bamboo p-4 rounded shadow-sm font-bold flex items-center justify-center">2. 茶碗<br>（ちゃわん）</div>
+                <div class="bg-matcha text-white p-4 rounded shadow-sm font-bold transform scale-105">3. 茶せん<br><span class="text-xs font-normal">（お茶をまぜる道具。今回はこれを作ります！）</span></div>
+                <div class="bg-bamboo p-4 rounded shadow-sm font-bold flex items-center justify-center">4. くせ直し<br><span class="text-xs font-normal">（茶せんの形を整える道具）</span></div>
+                <div class="bg-bamboo p-4 rounded shadow-sm font-bold flex items-center justify-center">5. 茶杓<br><span class="text-xs font-normal">（粉をすくうスプーン）</span></div>
+            </div>
+        </section>
+
+        <!-- 2 & 3. 顧客層と習う理由 -->
+        <section>
+            <h2 class="section-title">2. 茶道のイメージと、本当のすごさ</h2>
+            <div class="flex flex-col md:flex-row gap-4 mb-8">
+                <div class="flex-1 card bg-gray-50 border border-gray-200">
+                    <p class="text-center font-bold text-gray-500 mb-2">みんなが思っているイメージ</p>
+                    <p class="text-center text-lg">「礼儀（れいぎ）やルールが厳しそう…」</p>
+                </div>
+                <div class="flex-none flex justify-center items-center">
+                    <span class="text-2xl text-gray-400">↔️</span>
+                </div>
+                <div class="flex-1 card bg-matcha-light border-2 border-matcha">
+                    <p class="text-center font-bold text-matcha mb-2">本当のすごさ</p>
+                    <p class="text-center text-lg font-bold">言葉を使わなくても、相手を最高に喜ばせることができる！</p>
+                    <div class="mt-3 text-sm flex gap-4">
+                        <div class="flex-1 bg-white p-2 rounded"><strong>おもてなしをする人：</strong>お客さんのことを考えて、飾るお花やお菓子、お茶の味を何ヶ月も前から準備します。</div>
+                        <div class="flex-1 bg-white p-2 rounded"><strong>お客さん：</strong>もてなしてくれた人が「どんな気持ちで準備してくれたのかな」と感じ取ります。</div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 0;">3. どんな人が、なぜお茶を習うの？</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- ターゲット1 -->
+                <div class="card relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-matcha"></div>
+                    <h3 class="font-bold text-center bg-gray-100 py-2 rounded mb-4">お母さんたち<br><span class="text-xs font-normal text-gray-500">（一番多いです）</span></h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex gap-2"><span>✅</span><strong>家事や仕事を忘れてリラックスしたい</strong></li>
+                        <li class="flex gap-2"><span>✅</span><strong>心をからっぽにしたい</strong><br>静かな部屋でお茶を作ることだけに集中すると、イヤなことを忘れられます。</li>
+                        <li class="flex gap-2"><span>✅</span><strong>動きを美しくしたい</strong><br>指の使い方や姿勢が良くなって、ふだんの動きもキレイになります。</li>
+                    </ul>
+                </div>
+                <!-- ターゲット2 -->
+                <div class="card relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-matcha"></div>
+                    <h3 class="font-bold text-center bg-gray-100 py-2 rounded mb-4">会社で働く人、ホテルやレストランの人</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex gap-2"><span>✅</span><strong>相手を思いやる気持ちを育てたい</strong></li>
+                        <li class="flex gap-2"><span>✅</span><strong>最高のおもてなしを学びたい</strong></li>
+                    </ul>
+                </div>
+                <!-- ターゲット3 -->
+                <div class="card relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-matcha"></div>
+                    <h3 class="font-bold text-center bg-gray-100 py-2 rounded mb-4">男の人、家を建てるお仕事の人</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex gap-2"><span>✅</span><strong>かっこいい道具（茶碗など）が好きで使ってみたい</strong></li>
+                        <li class="flex gap-2"><span>✅</span><strong>将来、お茶を飲む専用の部屋を作りたい</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-4 p-4 bg-gray-50 rounded flex gap-4 items-center">
+                <span class="font-bold">その他の理由：</span>
+                <span class="text-sm">おばあちゃんやお母さんに勧められた / お寺の修行と関係があるから / 純粋においしい抹茶を自分で作りたい</span>
+            </div>
+        </section>
+
+        <!-- 4. 自宅で抹茶＆美味しい抹茶 -->
+        <section>
+            <h2 class="section-title">4. なぜお家で「茶せん」を使うの？ おいしい抹茶ってなに？</h2>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 左：自宅でやる理由 -->
+                <div>
+                    <h3 class="font-bold text-lg mb-3 border-l-4 border-matcha pl-2">お家で抹茶を作る理由</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3 bg-white p-3 rounded shadow-sm">
+                            <span class="text-2xl">🍵</span>
+                            <p>お店で飲んだ<strong>作りたての抹茶がおいしかった</strong>から、お家でも飲みたい！</p>
+                        </div>
+                        <div class="flex items-start gap-3 bg-white p-3 rounded shadow-sm">
+                            <span class="text-2xl">✨</span>
+                            <p>シャカシャカと<strong>自分でまぜて作るのが楽しい！</strong></p>
+                        </div>
+                        <div class="flex items-start gap-3 bg-white p-3 rounded shadow-sm">
+                            <span class="text-2xl">💪</span>
+                            <p>自分で上手においしいものが作れると<strong>うれしいし、自信になる！</strong>（料理や工作と同じ感覚）</p>
+                        </div>
+                        <div class="flex items-start gap-3 bg-white p-3 rounded shadow-sm">
+                            <span class="text-2xl">🫧</span>
+                            <p>機械でまぜるより、茶せんのほうが<strong>細かくてフワフワの泡ができて、おいしくなる</strong>から。（機械だと泡が粗くなったり、粉のかたまりができやすい）</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右：美味しい抹茶 -->
+                <div>
+                    <h3 class="font-bold text-lg mb-3 border-l-4 border-matcha pl-2">「おいしい抹茶」の正体</h3>
+                    <div class="bg-matcha-light border-2 border-matcha p-4 rounded-lg text-center mb-4">
+                        <p class="text-xl font-bold text-matcha mb-2">＝ 細かくてフワフワの泡がいっぱいある抹茶！</p>
+                        <p class="text-sm text-left">クリーミーで舌ざわりが良く、抹茶の少し苦い味とピッタリ合います。<br>また、「がんばって作ってよかった！」という特別な気分になります。</p>
+                    </div>
+
+                    <h4 class="font-bold bg-gray-200 py-1 px-3 rounded inline-block mb-2 text-sm">フワフワの泡を作るコツ（5つ）</h4>
+                    <ul class="list-disc pl-6 space-y-1 text-sm bg-white p-4 rounded shadow-sm">
+                        <li>粉を「こし器」でサラサラにする</li>
+                        <li>お湯はあつすぎない温度（70〜80度）</li>
+                        <li>お湯と粉の量をきっちり守る</li>
+                        <li>早くシャカシャカまぜる（こぼれないように深い茶碗を使う）</li>
+                        <li><strong>どんな「茶せん」を使うかが一番大事！</strong></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-6 bg-red-50 border-l-4 border-red-500 p-4 rounded shadow-sm">
+                <p class="font-bold text-red-700 text-lg mb-1">【とても大事な問題】誰でもおいしい抹茶が作れる「茶せん」ってどんなの？</p>
+                <p class="font-bold text-xl">答え ＝ 初心者でも「フワフワの泡」をたくさん作れる茶せんを選ぶこと！</p>
+            </div>
+        </section>
+
+        <!-- 5. 現状の課題 -->
+        <section>
+            <h2 class="section-title">5. 茶せんの種類と、今売っているものの問題点</h2>
+            
+            <div class="mb-6 p-4 bg-gray-50 rounded">
+                <p class="font-bold mb-2">💡 知っておくこと：フワフワの泡を作れる茶せんとは</p>
+                <p class="mb-2">先っぽの数が一番多い<strong>「120本」</strong>の茶せんが、一番フワフワの泡を作れます。お茶の先生は本数が少なくても上手に作れますが、<strong>初めての人には本数が多いものがオススメ</strong>です。</p>
+                <p class="text-sm">※参考：茶せんの種類一覧<br>
+                <a href="https://docs.google.com/spreadsheets/d/1JvCMJhr_BhCMNf2B68mnFbutHtnQ2-OIvED3D3Snruw/edit?gid=1112982196#gid=1112982196&range=A1" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline break-all">https://docs.google.com/spreadsheets/d/1JvCMJhr_BhCMNf2B68mnFbutHtnQ2-OIvED3D3Snruw/edit?gid=1112982196#gid=1112982196&range=A1</a>
+                </p>
+            </div>
+
+            <!-- 比較表 -->
+            <div class="overflow-x-auto">
+                <table class="w-full bg-white shadow-md rounded-lg overflow-hidden border-collapse">
+                    <thead>
+                        <tr class="bg-gray-200 text-gray-700 text-left">
+                            <th class="p-3 border-b border-r w-1/4">種類</th>
+                            <th class="p-3 border-b border-r w-1/4">良いところ</th>
+                            <th class="p-3 border-b border-r w-1/4 text-red-600">悪いところ・問題点</th>
+                            <th class="p-3 border-b w-1/4">Amazonで売っている例</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- 竹製 -->
+                        <tr class="border-b hover:bg-gray-50">
+                            <td class="p-3 border-r bg-bamboo font-bold text-center">
+                                竹の茶せん<br>
+                                <span class="text-xs font-normal">（一番ふつうのもの）</span>
+                            </td>
+                            <td class="p-3 border-r text-sm">
+                                <ul class="list-disc pl-4">
+                                    <li>先っぽが細くて、よくしなる（曲がる）ので、泡が作りやすい。</li>
+                                </ul>
+                            </td>
+                            <td class="p-3 border-r text-sm">
+                                <ul class="list-disc pl-4 text-red-700">
+                                    <li><strong>すぐにダメになる。</strong>（折れたり、カビが生えたりする）</li>
+                                    <li>作った人によって当たりハズレがある。</li>
+                                    <li class="mt-2 text-xs text-gray-600">※初心者の人は「竹だからすぐ壊れる」ということを知らないので、「すぐ壊れた！」と怒って低い評価をつけています。</li>
+                                    <li class="mt-2 text-xs text-gray-600">※竹で「120本」を作ると、持つところが太くなって手が疲れてしまうため、普通は80〜100本のものがよく使われています。</li>
+                                </ul>
+                            </td>
+                            <td class="p-3 text-xs">
+                                <ul class="space-y-1">
+                                    <li><a href="https://amzn.asia/d/0d2tMas5" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline break-all">https://amzn.asia/d/0d2tMas5</a></li>
+                                    <li><a href="https://amzn.asia/d/09SgcxSE" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline break-all">https://amzn.asia/d/09SgcxSE</a></li>
+                                </ul>
+                            </td>
+                        </tr>
+                        <!-- 樹脂製 -->
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-r bg-gray-100 font-bold text-center">
+                                樹脂（じゅし）の茶せん<br>
+                                <span class="text-xs font-normal">（プラスチックみたいな素材）</span>
+                            </td>
+                            <td class="p-3 border-r text-sm">
+                                <ul class="list-disc pl-4">
+                                    <li><strong>じょうぶで、ずっと使える！</strong></li>
+                                    <li>分解して洗えるので、とてもキレイ。</li>
+                                </ul>
+                            </td>
+                            <td class="p-3 border-r text-sm">
+                                <ul class="list-disc pl-4 text-red-700">
+                                    <li><strong>泡が作りにくい。</strong></li>
+                                    <li class="mt-1 text-xs text-gray-600">※竹よりも先っぽが太くて、しなりにくい（曲がりにくい）から。</li>
+                                    <li class="mt-1 text-xs text-gray-600">※他の会社が作っているものは、先っぽが短いからかもしれない。</li>
+                                    <li class="mt-1 text-xs text-gray-600">※他の会社は「100本」のものが多い。</li>
+                                </ul>
+                            </td>
+                            <td class="p-3 text-xs">
+                                <ul class="space-y-1">
+                                    <li><a href="https://amzn.asia/d/020Dvc8V" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline break-all">https://amzn.asia/d/020Dvc8V</a></li>
+                                    <li><a href="https://amzn.asia/d/04Mx244S" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline break-all">https://amzn.asia/d/04Mx244S</a></li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 6. 開発方針 -->
+        <section>
+            <h2 class="section-title">6. 新しく作る茶せんのアイディア</h2>
+            
+            <div class="bg-matcha text-white p-6 rounded-xl shadow-lg mb-8 text-center relative overflow-hidden">
+                <div class="absolute -right-4 -top-4 opacity-10 text-9xl">🍵</div>
+                <h3 class="text-xl mb-2">結論：竹と樹脂の「いいとこ取り」をする！</h3>
+                <p class="text-3xl font-bold bg-white text-matcha inline-block px-6 py-3 rounded-full shadow-md leading-tight">
+                    <span class="text-lg block">じょうぶな樹脂（じゅし）で、</span>
+                    「120本」の茶せんを作る
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- 泡を作りやすくする工夫 -->
+                <div class="card border-2 border-matcha">
+                    <h3 class="font-bold text-xl text-matcha mb-4 text-center border-b pb-2">🫧 泡を作りやすくする工夫</h3>
+                    <ul class="space-y-4">
+                        <li class="flex gap-3 items-start">
+                            <span class="bg-matcha text-white rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 mt-0.5">1</span>
+                            <div>
+                                <strong class="text-lg">「120本」にする</strong>
+                                <p class="text-sm text-gray-600">先っぽの数が多いほど、フワフワの泡が作りやすいため。（他の会社の樹脂製は100本）</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-3 items-start">
+                            <span class="bg-matcha text-white rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 mt-0.5">2</span>
+                            <div>
+                                <strong class="text-lg">持つところを細くする</strong>
+                                <p class="text-sm text-gray-600">にぎりやすくするため。竹で120本にすると太くなっちゃうけど、樹脂なら細く作れるはず！</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-3 items-start">
+                            <span class="bg-matcha text-white rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 mt-0.5">3</span>
+                            <div>
+                                <strong class="text-lg">親指を置く「へこみ」を作る</strong>
+                                <p class="text-sm text-gray-600">手がすべらなくなり、初めての人でもシャカシャカ振りやすくなります。</p>
+                            </div>
+                        </li>
+                        <li class="flex gap-3 items-start">
+                            <span class="bg-matcha text-white rounded-full w-6 h-6 flex items-center justify-center flex-shrink-0 mt-0.5">4</span>
+                            <div>
+                                <strong class="text-lg">先っぽの長さを調節する</strong>
+                                <p class="text-sm text-gray-600">「長い方が泡立てしやすいかも？」と考えているので、いくつか長さを変えて作ってみて実験します。</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 劣化防止・デザイン -->
+                <div class="space-y-6">
+                    <div class="card border-2 border-gray-300">
+                        <h3 class="font-bold text-xl text-gray-700 mb-4 text-center border-b pb-2">🛡️ じょうぶにする工夫</h3>
+                        <p class="text-lg text-center font-bold">素材に「樹脂（じゅし）」を使う</p>
+                        <p class="text-sm text-gray-600 mt-2">
+                            竹で作った120本の茶せんは、先が細くてすぐに折れてしまいます。これだと買った人がガッカリしてしまうので、折れなくてキレイに洗える樹脂を使います。
+                        </p>
+                    </div>
+
+                    <div class="card bg-bamboo border-2 border-[--matcha]">
+                        <h3 class="font-bold text-xl mb-4 text-center border-b border-gray-400 pb-2">🎨 色のアイディア</h3>
+                        <div class="flex items-center justify-center gap-4">
+                            <div class="w-16 h-16 rounded-full bg-[#d2b48c] border-2 border-white shadow-md"></div>
+                            <div>
+                                <p class="text-lg font-bold">竹と同じ「うすい茶色」</p>
+                                <p class="text-sm text-gray-700">お茶の伝統的な雰囲気をこわさないためです。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-gray-800 text-white text-center py-6 mt-12">
+        <p class="text-sm">© 新しいお茶の道具を作る計画</p>
+    </footer>
+
+    <!-- ダウンロードボタン (固定配置) -->
+    <button id="downloadBtn" class="fixed bottom-6 right-6 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full shadow-lg flex items-center gap-2 transition-transform transform hover:scale-105 z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+        HTMLをダウンロード
+    </button>
+
+    <script>
+        document.getElementById('downloadBtn').addEventListener('click', function() {
+            // 現在のドキュメントのクローンを作成
+            const clone = document.documentElement.cloneNode(true);
+            
+            // クローンからダウンロードボタン自身を削除
+            const btnInClone = clone.querySelector('#downloadBtn');
+            if (btnInClone) {
+                btnInClone.remove();
+            }
+            
+            // HTML文字列を生成
+            const htmlContent = "<!DOCTYPE html>\n" + clone.outerHTML;
+            
+            // Blobを作成
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            
+            // 一時的なダウンロードリンクを作成してクリック
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = 'chasen_oem_plan.html';
+            document.body.appendChild(link);
+            link.click();
+            
+            // 後処理
+            document.body.removeChild(link);
+            URL.revokeObjectURL(link.href);
+        });
+    </script>
+</body>
+</html>
